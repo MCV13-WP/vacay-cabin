@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:10:07.311184+00:00",
+  "generated_at": "2026-11-29T14:10:43.037517+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1171,10 +1171,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-11-28T14:10:06.092332+00:00",
-    "runtime_sec": 621.8,
-    "total_scraped": 957,
-    "total_filtered": 21,
+    "timestamp": "2026-11-29T14:10:42.175871+00:00",
+    "runtime_sec": 527.2,
+    "total_scraped": 956,
+    "total_filtered": 23,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1190,8 +1190,8 @@
         "error": null
       },
       "Recreatievastgoed.nl": {
-        "found": 567,
-        "in_results": 8,
+        "found": 565,
+        "in_results": 10,
         "new": 0,
         "error": null
       },
@@ -1202,7 +1202,7 @@
         "error": null
       },
       "UwBuitenleven.nl": {
-        "found": 37,
+        "found": 38,
         "in_results": 0,
         "new": 0,
         "error": null
