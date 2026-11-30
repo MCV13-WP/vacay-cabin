@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:10:43.037517+00:00",
+  "generated_at": "2026-11-30T16:54:38.419324+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -942,7 +942,7 @@
       "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
       "lat": 52.3372909,
       "lng": 5.7956364,
-      "offline": false,
+      "offline": true,
       "first_seen": "2026-09-10",
       "price_history": [
         {
@@ -1171,8 +1171,8 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-11-29T14:10:42.175871+00:00",
-    "runtime_sec": 527.2,
+    "timestamp": "2026-11-30T16:54:37.282814+00:00",
+    "runtime_sec": 637.0,
     "total_scraped": 956,
     "total_filtered": 23,
     "total_new": 0,
