@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:54:38.419324+00:00",
+  "generated_at": "2026-12-01T23:51:02.944650+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -975,13 +975,13 @@
     },
     {
       "source": "Handmatig toegevoegd",
-      "title": "403 ERROR",
+      "title": "Uniek gelegen 10-persoons Eikenhoeve nr 226 met sauna, direct aan het bos van Drents Landschap",
       "url": "https://www.succesparken.nl/uniek-gelegen-10-persoons-eikenhoeve-nr-226-met-sauna-direct-aan-het-bos-van-drents-landschap",
-      "price": null,
-      "bedrooms": null,
-      "persons": null,
+      "price": 349500,
+      "bedrooms": 5,
+      "persons": 10,
       "location": "",
-      "image": "",
+      "image": "https://cdn-cms.bookingexperts.com/media/4503/46/optimized.jpg",
       "sold": false,
       "raw": "",
       "is_manual": true,
@@ -1011,19 +1011,23 @@
         {
           "date": "2026-11-24",
           "price": null
+        },
+        {
+          "date": "2026-12-01",
+          "price": 349500
         }
       ],
       "price_trend": "stable"
     },
     {
       "source": "Handmatig toegevoegd",
-      "title": "403 ERROR",
+      "title": "Te koop luxe 10 persoons wellnessbungalow 313 op eigen grond",
       "url": "https://www.succesparken.nl/landgoed-het-grote-zand/te-koop-luxe-10-persoons-wellnessbungalow-313-op-eigen-grond",
       "price": null,
-      "bedrooms": null,
-      "persons": null,
+      "bedrooms": 5,
+      "persons": 10,
       "location": "",
-      "image": "",
+      "image": "https://cdn-cms.bookingexperts.com/media/3882/72/optimized.jpg",
       "sold": false,
       "raw": "",
       "is_manual": true,
@@ -1039,13 +1043,13 @@
     },
     {
       "source": "Handmatig toegevoegd",
-      "title": "403 ERROR",
+      "title": "Te koop 12 persoons recreatiewoning nr 6, Exclusief investeren in recreatief vastgoed in Drenthe,",
       "url": "https://www.succesparken.nl/landgoed-het-grote-zand/te-koop-12-persoons-recreatiewoning-nr-6-exclusief-investeren-in-recreatief-vastgoed-in-drenthe",
-      "price": null,
-      "bedrooms": null,
-      "persons": null,
+      "price": 299500,
+      "bedrooms": 6,
+      "persons": 12,
       "location": "",
-      "image": "",
+      "image": "https://cdn-cms.bookingexperts.com/media/4563/4/optimized.jpg",
       "sold": false,
       "raw": "",
       "is_manual": true,
@@ -1075,6 +1079,10 @@
         {
           "date": "2026-11-24",
           "price": null
+        },
+        {
+          "date": "2026-12-01",
+          "price": 299500
         }
       ],
       "price_trend": "stable"
@@ -1159,7 +1167,7 @@
       "raw": "Moderne, luxe 10 p vakantiewoning op Europarcs Limburg, 6 slaapkamers, 2 badkamers en ruime tuin. Susteren Nederland € 298.000 k.k. Maurice Eijpe Makelaardij en Planologisch Advies Favorieten Deel dez",
       "lat": 51.9662759,
       "lng": 5.6898926,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -1171,10 +1179,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-11-30T16:54:37.282814+00:00",
-    "runtime_sec": 637.0,
-    "total_scraped": 956,
-    "total_filtered": 23,
+    "timestamp": "2026-12-01T23:51:01.675513+00:00",
+    "runtime_sec": 627.7,
+    "total_scraped": 953,
+    "total_filtered": 27,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1184,14 +1192,14 @@
         "error": null
       },
       "Landal Makelaardij": {
-        "found": 250,
+        "found": 247,
         "in_results": 0,
         "new": 0,
         "error": null
       },
       "Recreatievastgoed.nl": {
         "found": 565,
-        "in_results": 10,
+        "in_results": 11,
         "new": 0,
         "error": null
       },
@@ -1209,7 +1217,7 @@
       },
       "VakantiehuisTekoop.nl": {
         "found": 36,
-        "in_results": 0,
+        "in_results": 3,
         "new": 0,
         "error": null
       },
