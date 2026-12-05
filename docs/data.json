@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:59:00.967671+00:00",
+  "generated_at": "2026-12-05T14:16:37.776903+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1108,7 +1108,7 @@
       "raw": "Well Limburg | Nederland € 239.000,-",
       "lat": 51.5545649,
       "lng": 6.0931309,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -1187,9 +1187,9 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-04T05:59:00.292023+00:00",
-    "runtime_sec": 565.8,
-    "total_scraped": 953,
+    "timestamp": "2026-12-05T14:16:36.981173+00:00",
+    "runtime_sec": 545.7,
+    "total_scraped": 952,
     "total_filtered": 22,
     "total_new": 0,
     "per_source": {
@@ -1200,7 +1200,7 @@
         "error": null
       },
       "Landal Makelaardij": {
-        "found": 247,
+        "found": 246,
         "in_results": 0,
         "new": 0,
         "error": null
