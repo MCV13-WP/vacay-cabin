@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:56:15.964996+00:00",
+  "generated_at": "2026-12-08T16:38:56.958295+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -942,7 +942,7 @@
       "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
       "lat": 52.3372909,
       "lng": 5.7956364,
-      "offline": false,
+      "offline": true,
       "first_seen": "2026-09-10",
       "price_history": [
         {
@@ -1175,7 +1175,7 @@
       "raw": "Moderne, luxe 10 p vakantiewoning op Europarcs Limburg, 6 slaapkamers, 2 badkamers en ruime tuin. Susteren Nederland € 298.000 k.k. Maurice Eijpe Makelaardij en Planologisch Advies Favorieten Deel dez",
       "lat": 51.9662759,
       "lng": 5.6898926,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -1187,10 +1187,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-07T16:56:14.950210+00:00",
-    "runtime_sec": 541.2,
+    "timestamp": "2026-12-08T16:38:55.786974+00:00",
+    "runtime_sec": 638.5,
     "total_scraped": 951,
-    "total_filtered": 26,
+    "total_filtered": 24,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1207,7 +1207,7 @@
       },
       "Recreatievastgoed.nl": {
         "found": 562,
-        "in_results": 13,
+        "in_results": 8,
         "new": 0,
         "error": null
       },
@@ -1225,7 +1225,7 @@
       },
       "VakantiehuisTekoop.nl": {
         "found": 36,
-        "in_results": 0,
+        "in_results": 3,
         "new": 0,
         "error": null
       },
