@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:03:47.004802+00:00",
+  "generated_at": "2026-12-10T20:51:38.326316+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1187,27 +1187,21 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-09T19:03:45.743818+00:00",
-    "runtime_sec": 588.3,
-    "total_scraped": 951,
-    "total_filtered": 22,
+    "timestamp": "2026-12-10T20:51:37.317951+00:00",
+    "runtime_sec": 540.1,
+    "total_scraped": 911,
+    "total_filtered": 24,
     "total_new": 0,
     "per_source": {
-      "CenterParcs Vastgoed": {
-        "found": 3,
-        "in_results": 0,
-        "new": 0,
-        "error": null
-      },
       "Landal Makelaardij": {
-        "found": 247,
+        "found": 246,
         "in_results": 0,
         "new": 0,
         "error": null
       },
       "Recreatievastgoed.nl": {
         "found": 562,
-        "in_results": 9,
+        "in_results": 11,
         "new": 0,
         "error": null
       },
@@ -1219,12 +1213,6 @@
       },
       "UwBuitenleven.nl": {
         "found": 39,
-        "in_results": 0,
-        "new": 0,
-        "error": null
-      },
-      "VakantiehuisTekoop.nl": {
-        "found": 36,
         "in_results": 0,
         "new": 0,
         "error": null
