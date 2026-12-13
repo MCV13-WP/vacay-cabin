@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:42:03.070687+00:00",
+  "generated_at": "2026-12-13T19:57:56.684705+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1108,7 +1108,7 @@
       "raw": "Well Limburg | Nederland € 239.000,-",
       "lat": 51.5545649,
       "lng": 6.0931309,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -1187,10 +1187,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-12T20:42:02.101978+00:00",
-    "runtime_sec": 593.5,
-    "total_scraped": 951,
-    "total_filtered": 22,
+    "timestamp": "2026-12-13T19:57:55.869807+00:00",
+    "runtime_sec": 554.0,
+    "total_scraped": 950,
+    "total_filtered": 26,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1205,15 +1205,9 @@
         "new": 0,
         "error": null
       },
-      "Marktplaats": {
-        "found": 1,
-        "in_results": 0,
-        "new": 0,
-        "error": null
-      },
       "Recreatievastgoed.nl": {
         "found": 562,
-        "in_results": 9,
+        "in_results": 13,
         "new": 0,
         "error": null
       },
