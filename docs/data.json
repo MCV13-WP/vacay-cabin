@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:22:03.588457+00:00",
+  "generated_at": "2026-12-16T01:08:30.886351+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1187,9 +1187,9 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-14T22:22:02.566336+00:00",
-    "runtime_sec": 566.0,
-    "total_scraped": 950,
+    "timestamp": "2026-12-16T01:08:29.523858+00:00",
+    "runtime_sec": 575.3,
+    "total_scraped": 949,
     "total_filtered": 24,
     "total_new": 0,
     "per_source": {
@@ -1200,7 +1200,7 @@
         "error": null
       },
       "Landal Makelaardij": {
-        "found": 246,
+        "found": 245,
         "in_results": 0,
         "new": 0,
         "error": null
