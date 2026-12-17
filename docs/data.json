@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-16T16:03:10.077219+00:00",
-  "new_listings": [],
+  "generated_at": "2026-12-17T11:41:20.422042+00:00",
+  "new_listings": [
+    {
+      "source": "Recreatievastgoed.nl",
+      "title": "Nunspeet – Gelderland | Nederland",
+      "url": "https://recreatievastgoed.nl/woning/randmeerweg-14-60-nunspeet/",
+      "price": 339000,
+      "bedrooms": 4,
+      "persons": 8,
+      "location": "Nunspeet, Gelderland | Nederland",
+      "image": "https://recreatievastgoed.nl/wp-content/uploads/2025/11/85668-158333.jpg",
+      "sold": false,
+      "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
+      "lat": 52.3372909,
+      "lng": 5.7956364
+    }
+  ],
   "all_listings": [
     {
       "source": "Recreatievastgoed.nl",
@@ -930,27 +945,6 @@
       "price_trend": "unknown"
     },
     {
-      "source": "VakantiehuisTekoop.nl",
-      "title": "Boshuisje Drenthe IJhorst",
-      "url": "https://www.vakantiehuistekoop.nl/nl/recreatiewoningen-te-koop/4081/boshuisje-drenthe",
-      "price": 175000,
-      "bedrooms": null,
-      "persons": null,
-      "location": "Boshuisje Drenthe IJhorst",
-      "image": "",
-      "sold": false,
-      "raw": "Boshuisje Drenthe IJhorst Nederland € 175.000 k.k. Particuliere verkoop Favorieten Deel deze woning Al 143 keer bekeken",
-      "offline": true,
-      "first_seen": "2026-09-18",
-      "price_history": [
-        {
-          "date": "2026-09-18",
-          "price": 175000
-        }
-      ],
-      "price_trend": "unknown"
-    },
-    {
       "source": "Handmatig toegevoegd",
       "title": "403 ERROR",
       "url": "https://www.succesparken.nl/uniek-gelegen-10-persoons-eikenhoeve-nr-226-met-sauna-direct-aan-het-bos-van-drents-landschap",
@@ -1085,7 +1079,7 @@
       "raw": "Well Limburg | Nederland € 239.000,-",
       "lat": 51.5545649,
       "lng": 6.0931309,
-      "offline": false,
+      "offline": true,
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -1161,14 +1155,37 @@
         }
       ],
       "price_trend": "unknown"
+    },
+    {
+      "source": "Recreatievastgoed.nl",
+      "title": "Nunspeet – Gelderland | Nederland",
+      "url": "https://recreatievastgoed.nl/woning/randmeerweg-14-60-nunspeet/",
+      "price": 339000,
+      "bedrooms": 4,
+      "persons": 8,
+      "location": "Nunspeet, Gelderland | Nederland",
+      "image": "https://recreatievastgoed.nl/wp-content/uploads/2025/11/85668-158333.jpg",
+      "sold": false,
+      "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
+      "lat": 52.3372909,
+      "lng": 5.7956364,
+      "offline": false,
+      "first_seen": "2026-12-17",
+      "price_history": [
+        {
+          "date": "2026-12-17",
+          "price": 339000
+        }
+      ],
+      "price_trend": "unknown"
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-16T16:03:09.306488+00:00",
-    "runtime_sec": 608.9,
-    "total_scraped": 951,
-    "total_filtered": 20,
-    "total_new": 0,
+    "timestamp": "2026-12-17T11:41:19.386000+00:00",
+    "runtime_sec": 591.6,
+    "total_scraped": 950,
+    "total_filtered": 22,
+    "total_new": 1,
     "per_source": {
       "CenterParcs Vastgoed": {
         "found": 3,
@@ -1177,15 +1194,15 @@
         "error": null
       },
       "Landal Makelaardij": {
-        "found": 245,
+        "found": 244,
         "in_results": 0,
         "new": 0,
         "error": null
       },
       "Recreatievastgoed.nl": {
         "found": 563,
-        "in_results": 7,
-        "new": 0,
+        "in_results": 9,
+        "new": 1,
         "error": null
       },
       "RecreatiewoningenTekoop.nl": {

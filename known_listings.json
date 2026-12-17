@@ -926,27 +926,6 @@
     ],
     "price_trend": "unknown"
   },
-  "https://www.vakantiehuistekoop.nl/nl/recreatiewoningen-te-koop/4081/boshuisje-drenthe": {
-    "source": "VakantiehuisTekoop.nl",
-    "title": "Boshuisje Drenthe IJhorst",
-    "url": "https://www.vakantiehuistekoop.nl/nl/recreatiewoningen-te-koop/4081/boshuisje-drenthe",
-    "price": 175000,
-    "bedrooms": null,
-    "persons": null,
-    "location": "Boshuisje Drenthe IJhorst",
-    "image": "",
-    "sold": false,
-    "raw": "Boshuisje Drenthe IJhorst Nederland € 175.000 k.k. Particuliere verkoop Favorieten Deel deze woning Al 143 keer bekeken",
-    "offline": true,
-    "first_seen": "2026-09-18",
-    "price_history": [
-      {
-        "date": "2026-09-18",
-        "price": 175000
-      }
-    ],
-    "price_trend": "unknown"
-  },
   "https://www.succesparken.nl/uniek-gelegen-10-persoons-eikenhoeve-nr-226-met-sauna-direct-aan-het-bos-van-drents-landschap": {
     "source": "Handmatig toegevoegd",
     "title": "403 ERROR",
@@ -1082,7 +1061,7 @@
     "raw": "Well Limburg | Nederland € 239.000,-",
     "lat": 51.5545649,
     "lng": 6.0931309,
-    "offline": false,
+    "offline": true,
     "first_seen": "2026-10-29",
     "price_history": [
       {
@@ -1159,8 +1138,31 @@
     ],
     "price_trend": "unknown"
   },
+  "https://recreatievastgoed.nl/woning/randmeerweg-14-60-nunspeet": {
+    "source": "Recreatievastgoed.nl",
+    "title": "Nunspeet – Gelderland | Nederland",
+    "url": "https://recreatievastgoed.nl/woning/randmeerweg-14-60-nunspeet/",
+    "price": 339000,
+    "bedrooms": 4,
+    "persons": 8,
+    "location": "Nunspeet, Gelderland | Nederland",
+    "image": "https://recreatievastgoed.nl/wp-content/uploads/2025/11/85668-158333.jpg",
+    "sold": false,
+    "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
+    "lat": 52.3372909,
+    "lng": 5.7956364,
+    "offline": false,
+    "first_seen": "2026-12-17",
+    "price_history": [
+      {
+        "date": "2026-12-17",
+        "price": 339000
+      }
+    ],
+    "price_trend": "unknown"
+  },
   "_meta": {
-    "last_new_found": "2026-11-20",
+    "last_new_found": "2026-12-17",
     "source_zero_streak": {
       "VakantiehuisTekoop.nl": 0,
       "Veluwechalets.nl": 0,
