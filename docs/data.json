@@ -1,21 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:41:20.422042+00:00",
-  "new_listings": [
-    {
-      "source": "Recreatievastgoed.nl",
-      "title": "Nunspeet – Gelderland | Nederland",
-      "url": "https://recreatievastgoed.nl/woning/randmeerweg-14-60-nunspeet/",
-      "price": 339000,
-      "bedrooms": 4,
-      "persons": 8,
-      "location": "Nunspeet, Gelderland | Nederland",
-      "image": "https://recreatievastgoed.nl/wp-content/uploads/2025/11/85668-158333.jpg",
-      "sold": false,
-      "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
-      "lat": 52.3372909,
-      "lng": 5.7956364
-    }
-  ],
+  "generated_at": "2026-12-18T11:14:05.961098+00:00",
+  "new_listings": [],
   "all_listings": [
     {
       "source": "Recreatievastgoed.nl",
@@ -1079,7 +1064,7 @@
       "raw": "Well Limburg | Nederland € 239.000,-",
       "lat": 51.5545649,
       "lng": 6.0931309,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -1181,11 +1166,11 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-17T11:41:19.386000+00:00",
-    "runtime_sec": 591.6,
+    "timestamp": "2026-12-18T11:14:04.946623+00:00",
+    "runtime_sec": 640.5,
     "total_scraped": 950,
     "total_filtered": 22,
-    "total_new": 1,
+    "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
         "found": 3,
@@ -1202,7 +1187,7 @@
       "Recreatievastgoed.nl": {
         "found": 563,
         "in_results": 9,
-        "new": 1,
+        "new": 0,
         "error": null
       },
       "RecreatiewoningenTekoop.nl": {
