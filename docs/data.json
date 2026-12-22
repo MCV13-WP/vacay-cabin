@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:58:37.988969+00:00",
+  "generated_at": "2026-12-22T12:41:59.151066+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -931,13 +931,13 @@
     },
     {
       "source": "Handmatig toegevoegd",
-      "title": "403 ERROR",
+      "title": "Uniek gelegen 10-persoons Eikenhoeve nr 226 met sauna, direct aan het bos van Drents Landschap",
       "url": "https://www.succesparken.nl/uniek-gelegen-10-persoons-eikenhoeve-nr-226-met-sauna-direct-aan-het-bos-van-drents-landschap",
-      "price": null,
-      "bedrooms": null,
-      "persons": null,
+      "price": 349500,
+      "bedrooms": 5,
+      "persons": 10,
       "location": "",
-      "image": "",
+      "image": "https://cdn-cms.bookingexperts.com/media/4503/46/optimized.jpg",
       "sold": false,
       "raw": "",
       "is_manual": true,
@@ -975,6 +975,10 @@
         {
           "date": "2026-12-03",
           "price": null
+        },
+        {
+          "date": "2026-12-22",
+          "price": 349500
         }
       ],
       "price_trend": "stable"
@@ -1003,13 +1007,13 @@
     },
     {
       "source": "Handmatig toegevoegd",
-      "title": "403 ERROR",
+      "title": "Te koop 12 persoons recreatiewoning nr 6, Exclusief investeren in recreatief vastgoed in Drenthe,",
       "url": "https://www.succesparken.nl/landgoed-het-grote-zand/te-koop-12-persoons-recreatiewoning-nr-6-exclusief-investeren-in-recreatief-vastgoed-in-drenthe",
-      "price": null,
-      "bedrooms": null,
-      "persons": null,
+      "price": 299500,
+      "bedrooms": 6,
+      "persons": 12,
       "location": "",
-      "image": "",
+      "image": "https://cdn-cms.bookingexperts.com/media/4563/4/optimized.jpg",
       "sold": false,
       "raw": "",
       "is_manual": true,
@@ -1047,6 +1051,10 @@
         {
           "date": "2026-12-03",
           "price": null
+        },
+        {
+          "date": "2026-12-22",
+          "price": 299500
         }
       ],
       "price_trend": "stable"
@@ -1064,7 +1072,7 @@
       "raw": "Well Limburg | Nederland € 239.000,-",
       "lat": 51.5545649,
       "lng": 6.0931309,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -1166,18 +1174,12 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-21T12:58:36.809578+00:00",
-    "runtime_sec": 618.1,
-    "total_scraped": 950,
-    "total_filtered": 24,
+    "timestamp": "2026-12-22T12:41:57.824408+00:00",
+    "runtime_sec": 686.5,
+    "total_scraped": 911,
+    "total_filtered": 21,
     "total_new": 0,
     "per_source": {
-      "CenterParcs Vastgoed": {
-        "found": 3,
-        "in_results": 0,
-        "new": 0,
-        "error": null
-      },
       "Landal Makelaardij": {
         "found": 244,
         "in_results": 0,
@@ -1186,7 +1188,7 @@
       },
       "Recreatievastgoed.nl": {
         "found": 563,
-        "in_results": 11,
+        "in_results": 9,
         "new": 0,
         "error": null
       },
@@ -1198,12 +1200,6 @@
       },
       "UwBuitenleven.nl": {
         "found": 39,
-        "in_results": 0,
-        "new": 0,
-        "error": null
-      },
-      "VakantiehuisTekoop.nl": {
-        "found": 36,
         "in_results": 0,
         "new": 0,
         "error": null
