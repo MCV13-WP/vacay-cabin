@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:09:39.226617+00:00",
+  "generated_at": "2026-12-26T11:40:28.622751+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1147,7 +1147,7 @@
       "raw": "Moderne, luxe 10 p vakantiewoning op Europarcs Limburg, 6 slaapkamers, 2 badkamers en ruime tuin. Susteren Nederland € 298.000 k.k. Maurice Eijpe Makelaardij en Planologisch Advies Favorieten Deel dez",
       "lat": 51.9662759,
       "lng": 5.6898926,
-      "offline": false,
+      "offline": true,
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -1182,10 +1182,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-25T12:09:38.178246+00:00",
-    "runtime_sec": 551.8,
+    "timestamp": "2026-12-26T11:40:27.614727+00:00",
+    "runtime_sec": 539.4,
     "total_scraped": 950,
-    "total_filtered": 30,
+    "total_filtered": 21,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1202,7 +1202,7 @@
       },
       "Recreatievastgoed.nl": {
         "found": 563,
-        "in_results": 14,
+        "in_results": 8,
         "new": 0,
         "error": null
       },
@@ -1220,7 +1220,7 @@
       },
       "VakantiehuisTekoop.nl": {
         "found": 36,
-        "in_results": 3,
+        "in_results": 0,
         "new": 0,
         "error": null
       },
