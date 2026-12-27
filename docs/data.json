@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:40:28.622751+00:00",
+  "generated_at": "2026-12-27T11:49:59.992356+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -933,7 +933,7 @@
       "source": "Handmatig toegevoegd",
       "title": "403 ERROR",
       "url": "https://www.succesparken.nl/uniek-gelegen-10-persoons-eikenhoeve-nr-226-met-sauna-direct-aan-het-bos-van-drents-landschap",
-      "price": null,
+      "price": 9000,
       "bedrooms": null,
       "persons": null,
       "location": "",
@@ -983,9 +983,13 @@
         {
           "date": "2026-12-23",
           "price": null
+        },
+        {
+          "date": "2026-12-27",
+          "price": 9000
         }
       ],
-      "price_trend": "stable"
+      "price_trend": "down"
     },
     {
       "source": "Handmatig toegevoegd",
@@ -1147,7 +1151,7 @@
       "raw": "Moderne, luxe 10 p vakantiewoning op Europarcs Limburg, 6 slaapkamers, 2 badkamers en ruime tuin. Susteren Nederland € 298.000 k.k. Maurice Eijpe Makelaardij en Planologisch Advies Favorieten Deel dez",
       "lat": 51.9662759,
       "lng": 5.6898926,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-11-20",
       "price_history": [
         {
@@ -1182,10 +1186,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-26T11:40:27.614727+00:00",
-    "runtime_sec": 539.4,
+    "timestamp": "2026-12-27T11:49:58.764472+00:00",
+    "runtime_sec": 587.2,
     "total_scraped": 950,
-    "total_filtered": 21,
+    "total_filtered": 25,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1202,7 +1206,7 @@
       },
       "Recreatievastgoed.nl": {
         "found": 563,
-        "in_results": 8,
+        "in_results": 9,
         "new": 0,
         "error": null
       },
@@ -1220,7 +1224,7 @@
       },
       "VakantiehuisTekoop.nl": {
         "found": 36,
-        "in_results": 0,
+        "in_results": 3,
         "new": 0,
         "error": null
       },
