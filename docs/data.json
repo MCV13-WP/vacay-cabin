@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:06:38.898927+00:00",
+  "generated_at": "2027-01-01T13:38:45.941750+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1202,10 +1202,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2026-12-31T13:06:37.753446+00:00",
-    "runtime_sec": 613.4,
+    "timestamp": "2027-01-01T13:38:44.904402+00:00",
+    "runtime_sec": 562.0,
     "total_scraped": 949,
-    "total_filtered": 21,
+    "total_filtered": 22,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1222,7 +1222,7 @@
       },
       "Recreatievastgoed.nl": {
         "found": 563,
-        "in_results": 8,
+        "in_results": 9,
         "new": 0,
         "error": null
       },
