@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:38:45.941750+00:00",
+  "generated_at": "2027-01-02T12:10:21.598068+00:00",
   "new_listings": [],
   "all_listings": [
     {
@@ -1100,7 +1100,7 @@
       "raw": "Well Limburg | Nederland € 239.000,-",
       "lat": 51.5545649,
       "lng": 6.0931309,
-      "offline": true,
+      "offline": false,
       "first_seen": "2026-10-29",
       "price_history": [
         {
@@ -1190,7 +1190,7 @@
       "raw": "Nunspeet Gelderland | Nederland € 339.000,- 8 65 m²",
       "lat": 52.3372909,
       "lng": 5.7956364,
-      "offline": false,
+      "offline": true,
       "first_seen": "2026-12-17",
       "price_history": [
         {
@@ -1202,10 +1202,10 @@
     }
   ],
   "run_stats": {
-    "timestamp": "2027-01-01T13:38:44.904402+00:00",
-    "runtime_sec": 562.0,
-    "total_scraped": 949,
-    "total_filtered": 22,
+    "timestamp": "2027-01-02T12:10:20.607437+00:00",
+    "runtime_sec": 579.5,
+    "total_scraped": 948,
+    "total_filtered": 21,
     "total_new": 0,
     "per_source": {
       "CenterParcs Vastgoed": {
@@ -1215,14 +1215,14 @@
         "error": null
       },
       "Landal Makelaardij": {
-        "found": 244,
+        "found": 243,
         "in_results": 0,
         "new": 0,
         "error": null
       },
       "Recreatievastgoed.nl": {
         "found": 563,
-        "in_results": 9,
+        "in_results": 8,
         "new": 0,
         "error": null
       },
